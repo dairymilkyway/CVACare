@@ -1,0 +1,14 @@
+/* App.css - Main application styles */
+
+.App {
+  width: 100%;
+  min-height: 100vh;
+}
+
+/* Reset any default Vite styles that might interfere */
+#root {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  text-align: left;
+}
